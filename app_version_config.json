@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.5.0+32",
+  "latest_version": "1.6.0+34",
   "min_supported_version": "1.0.0",
-  "update_message": "9구역 원양 심층(81~90판), 6구역 보스 예티게, 주간 도전이 들어왔어요!",
-  "update_message_en": "Zone 9: Midnight Zone (Stages 81–90), the Zone 6 boss Yeti Crab, and Weekly Challenges are here!",
+  "update_message": "10구역 오징어 산란지·11구역 검은 모래 언덕(91~110판)과 새 보스 그린란드 상어·거대 삼천발이가 들어왔어요!",
+  "update_message_en": "Zone 10: Squid Nursery and Zone 11: Black Dunes (Stages 91–110), plus two new bosses — the Greenland Shark and the Giant Basket Star!",
   "versus_search_seconds": 8,
   "ios_store_url": "https://apps.apple.com/app/id6812717941",
   "android_store_url": "https://play.google.com/store/apps/details?id=com.nekarose.dumbojump"
