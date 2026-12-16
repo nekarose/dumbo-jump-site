@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.7.0+35",
+  "latest_version": "1.9.0+37",
   "min_supported_version": "1.0.0",
-  "update_message": "바다에 크리스마스가 왔어요! 새 캐릭터 클리오네와 대전 승점 순위표도 들어왔어요.",
-  "update_message_en": "Christmas comes to the sea! Meet the new character Clione and the new Versus Points leaderboard.",
+  "update_message": "새 버전이 나왔어요! 발판 가운데로 점프하면 퍼펙트, 3연속 성공하고 클리어하면 진주를 하나 더 받아요.",
+  "update_message_en": "A new version is here! Land in the center for a Perfect jump, and chain three to earn an extra pearl.",
   "versus_search_seconds": 8,
   "ios_store_url": "https://apps.apple.com/app/id6812717941",
   "android_store_url": "https://play.google.com/store/apps/details?id=com.nekarose.dumbojump"
