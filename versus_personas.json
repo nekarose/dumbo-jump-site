@@ -110,6 +110,9 @@
     {"id": "seed_v38", "nickname": "Sam_Lee", "platform": "ios", "timeZone": "America/Toronto", "joined": "2026-09-22", "style": "steady", "startSeconds": 76, "dailyGain": 0.5, "floorSeconds": 57, "activeHours": ["12:00-12:45", "20:00-22:30"]},
     {"id": "seed_v39", "nickname": "방울토마토", "platform": "android", "timeZone": "Asia/Seoul", "joined": "2026-12-14", "style": "grower", "startSeconds": 108, "dailyGain": 1.6, "floorSeconds": 74, "activeHours": ["07:30-08:20", "12:20-13:00", "19:00-21:00"]},
     {"id": "seed_v40", "nickname": "hana_1103", "platform": "ios", "timeZone": "Asia/Seoul", "joined": "2026-12-16", "style": "steady", "startSeconds": 104, "dailyGain": 0.7, "floorSeconds": 85, "activeHours": ["12:10-12:50", "21:00-23:00"], "versus": {"style": "weekend"}},
-    {"id": "seed_v41", "nickname": "tomas_r", "platform": "android", "timeZone": "Europe/Lisbon", "joined": "2026-12-18", "style": "risky", "startSeconds": 98, "dailyGain": 1.0, "floorSeconds": 80, "activeHours": ["12:30-13:30", "21:00-23:00"], "versus": {"style": "revenge"}}
+    {"id": "seed_v41", "nickname": "tomas_r", "platform": "android", "timeZone": "Europe/Lisbon", "joined": "2026-12-18", "style": "risky", "startSeconds": 98, "dailyGain": 1.0, "floorSeconds": 80, "activeHours": ["12:30-13:30", "21:00-23:00"], "versus": {"style": "revenge"}},
+    {"id": "seed_v42", "nickname": "곰돌이빵", "platform": "android", "timeZone": "Asia/Seoul", "joined": "2026-12-21", "style": "grower", "startSeconds": 107, "dailyGain": 1.5, "floorSeconds": 76, "activeHours": ["08:00-08:40", "12:30-13:10", "20:30-22:30"], "versus": {"style": "revenge"}},
+    {"id": "seed_v43", "nickname": "jiwoo_77", "platform": "ios", "timeZone": "Asia/Seoul", "joined": "2026-12-23", "style": "steady", "startSeconds": 102, "dailyGain": 0.6, "floorSeconds": 84, "activeHours": ["12:00-12:50", "22:00-23:50"]},
+    {"id": "seed_v44", "nickname": "marco_p", "platform": "android", "timeZone": "Europe/Rome", "joined": "2026-12-26", "style": "risky", "startSeconds": 100, "dailyGain": 1.0, "floorSeconds": 79, "activeHours": ["12:30-13:30", "18:30-19:30", "21:30-23:00"], "versus": {"style": "weekend"}}
   ]
 }
